@@ -1,151 +1,137 @@
-# 👋 Hi, I'm Prince Singh
+# Prince Singh
 
-### Full-Stack Developer | MERN Stack | Backend Engineering | Problem Solver
+### Software Developer | Full-Stack Engineer | MERN Stack
 
-I build scalable, reliable, and user-focused web applications that solve real-world problems. My primary interests lie in backend engineering, RESTful API development, database design, authentication, and building complete full-stack products.
+I am a Computer Science undergraduate at Parul University, focused on building scalable web applications and reliable backend systems. I enjoy designing RESTful APIs, developing full-stack products, working with databases, and solving practical engineering problems.
 
-- 🔭 Building real-world applications using the MERN stack.
-- 💻 Focused on Backend Development and API Engineering.
-- 🌱 Currently strengthening Advanced Node.js, System Design, and Data Structures & Algorithms.
-- 🧠 Practicing problem-solving and DSA on LeetCode.
-- 🤝 Interested in Open Source, Software Engineering Internships, and Developer Collaborations.
-- 📍 Vadodara, Gujarat, India.
-- 📫 **Email:** rajputprincesingh536@gmail.com
+My primary interests include backend development, software architecture, authentication systems, and building technology that solves real-world problems.
+
+**Currently focused on:** Advanced Node.js, Backend Engineering, System Design, and Data Structures & Algorithms.
 
 ---
 
-## 🌐 Connect With Me
+## Professional Overview
 
-<p align="left">
-<a href="https://www.linkedin.com/in/prince-singh536"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://leetcode.com/princesingh536"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-<a href="https://www.hackerrank.com/princesingh536"><img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
-<a href="https://x.com/princesinghoff7"><img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white" /></a>
-<a href="mailto:rajputprincesingh536@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
----
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-<p>
-<img src="https://skillicons.dev/icons?i=javascript,typescript,java,python,cpp" />
-</p>
-
-### Frontend Development
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,angular,vue,vite" />
-</p>
-
-### Backend Development
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi" />
-</p>
-
-### Databases
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
-
-### Developer Tools & Technologies
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,firebase" />
-</p>
-
-### Core Computer Science
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Computer Networks
-- RESTful API Design
-- Authentication & Authorization (JWT)
-- Database Design
+- **Primary Focus:** Full-Stack & Backend Development
+- **Frontend:** React.js, JavaScript, TypeScript, HTML, CSS
+- **Backend:** Node.js, Express.js, REST APIs
+- **Databases:** MongoDB, MySQL
+- **Programming:** Java, JavaScript, Python
+- **Tools:** Git, GitHub, Postman, VS Code
+- **Currently Learning:** System Design & Advanced Backend Engineering
+- **Location:** Vadodara, Gujarat, India
+- **Availability:** Open to Software Engineering Internships and Opportunities
 
 ---
 
-## 🚀 Featured Projects
+## Technical Expertise
 
-### 1. VibeConnect
+| Category          | Technologies                                         |
+| ----------------- | ---------------------------------------------------- |
+| Languages         | Java, JavaScript, TypeScript, Python                 |
+| Frontend          | React.js, HTML5, CSS3, Angular                       |
+| Backend           | Node.js, Express.js, Django, Flask, FastAPI          |
+| Databases         | MongoDB, MySQL                                       |
+| Authentication    | JWT, Role-Based Access Control                       |
+| API Development   | RESTful APIs, Postman                                |
+| Tools & Platforms | Git, GitHub, VS Code, Firebase                       |
+| Core CS           | DSA, OOP, DBMS, Operating Systems, Computer Networks |
+
+---
+
+## Selected Projects
+
+### VibeConnect
+
 **Creator–Brand Collaboration Platform**
 
-A full-stack platform connecting content creators with brands through campaign discovery, creator profiles, analytics, and collaboration management.
+A full-stack platform designed to connect content creators with brands and simplify collaboration management.
 
-**Tech:** React, TypeScript, Node.js, Express.js, MongoDB, JWT.
+- Creator and brand dashboards
+- Campaign discovery and management
+- Profile and media kit management
+- Analytics and AI-powered assistance
+- Authentication and user management
 
-### 2. PulseCare HMS
+**Technology:** React, TypeScript, Node.js, Express.js, MongoDB, JWT
+
+[View Repository](https://github.com/princesinghi7/VibeConnect)
+
+### PulseCare HMS
+
 **Hospital Management System**
 
-A healthcare management platform designed to streamline patient management, doctor workflows, appointments, and medical records.
+A healthcare management platform focused on streamlining hospital workflows and managing patient-related operations.
 
-**Tech:** React, Node.js, Express.js, MongoDB, JWT, RBAC.
+- Patient and doctor management
+- Appointment management
+- Role-based access control
+- Secure authentication
+- REST API architecture
 
-### 3. SafeAura
+**Technology:** React, Node.js, Express.js, MongoDB, JWT
+
+### SafeAura
+
 **Women Safety Application**
 
-A safety-focused mobile application featuring emergency SOS alerts, trusted contacts, and live location sharing.
+A mobile safety solution designed to provide emergency assistance through SOS alerts and location sharing.
 
-**Tech:** Flutter, Dart, Firebase, GPS.
+- Emergency SOS activation
+- Trusted contact management
+- Live location sharing
+- Firebase-based data management
 
-### 4. Growvia
+**Technology:** Flutter, Dart, Firebase, GPS
+
+**Recognition:** 3rd Rank – Poster Presentation, ICSUMMIT 2026, Parul University.
+
+### Growvia
+
 **Freelancer & Marketing Marketplace**
 
-A marketplace concept connecting service providers and customers for digital services, creative work, and marketing solutions.
+A marketplace concept designed to connect service providers with customers looking for digital services and creative solutions.
 
-**Tech:** MERN Stack.
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=princesinghi7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=princesinghi7&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=princesinghi7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
+**Technology:** MERN Stack
 
 ---
 
-## 📈 Contribution Activity
+## Problem Solving
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=princesinghi7&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
+I actively practice Data Structures and Algorithms to strengthen my problem-solving and programming fundamentals.
 
----
-
-## 🏆 GitHub Achievements
-
-<p align="left">
-<img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="65" alt="Pull Shark" />
-</p>
-
-**Earned:** Pull Shark 🦈
-
-Working towards more open-source contributions and GitHub achievements.
+- LeetCode: [View Profile](https://leetcode.com/princesingh536)
+- HackerRank: [View Profile](https://www.hackerrank.com/princesingh536)
 
 ---
 
-## 🎯 Current Goals
+## GitHub Activity
 
-- Build production-ready MERN stack applications.
-- Improve backend architecture and system design skills.
-- Contribute to meaningful open-source projects.
-- Strengthen DSA and problem-solving abilities.
-- Collaborate with developers and engineering teams.
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=princesinghi7&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=princesinghi7\&show_icons=true\&theme=github_dark\&hide_border=true)" width="49%" />   \<img src="[https://streak-stats.demolab.com?user=princesinghi7&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=princesinghi7\&theme=github-dark-blue\&hide_border=true)" width="49%" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=princesinghi7&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=princesinghi7\&theme=github-compact\&hide_border=true)" width="100%" /> \</p>
 
 ---
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=princesinghi7&label=Profile%20Views&color=blueviolet&style=flat-square" />
-</p>
+## Achievements & Recognition
 
-<p align="center">
-<b>Building. Learning. Solving. Improving. 🚀</b>
-<br/>
-<i>Turning ideas into scalable software, one commit at a time.</i>
-</p>
+- Pull Shark – GitHub Achievement.
+- 3rd Rank Poster Presentation – ICSUMMIT 2026, Parul University.
+- HackerRank Java Certification.
+- Active participant in coding practice and open-source learning.
+
+---
+
+## Connect
+
+- **LinkedIn:** [Prince Singh](https://www.linkedin.com/in/prince-singh536)
+- **GitHub:** [princesinghi7](https://github.com/princesinghi7)
+- **LeetCode:** [Prince Singh](https://leetcode.com/princesingh536)
+- **HackerRank:** [Prince Singh](https://www.hackerrank.com/princesingh536)
+- **Email:** [rajputprincesingh536@gmail.com](mailto\:rajputprincesingh536@gmail.com)
+
+---
+
+\<p align="center">
+&#x20; \<i>Building practical solutions through engineering, continuous learning, and problem-solving.\</i>
+\</p>
