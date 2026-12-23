@@ -1,86 +1,151 @@
-# 👋 Prince Singh 
-### Full-Stack Web Developer | MERN Stack | Problem Solver  
+# 👋 Hi, I'm Prince Singh
 
-I’m a **Full-Stack Web Developer** passionate about building **scalable, efficient, and user-focused web applications**.  
-I enjoy working on backend systems, APIs, and solving real-world problems through clean code and modern technologies.
+### Full-Stack Developer | MERN Stack | Backend Engineering | Problem Solver
 
-- 💻 Strong focus on **Backend Development**
-- 🌱 Currently improving **system design & advanced Node.js**
-- 🧠 Active **DSA problem solver**
-- 🤝 Open to **internships, freelance work, and full-time roles**
-- 📫 Reach me at: **rajputprincesingh536@gmail.com**
+I build scalable, reliable, and user-focused web applications that solve real-world problems. My primary interests lie in backend engineering, RESTful API development, database design, authentication, and building complete full-stack products.
+
+- 🔭 Building real-world applications using the MERN stack.
+- 💻 Focused on Backend Development and API Engineering.
+- 🌱 Currently strengthening Advanced Node.js, System Design, and Data Structures & Algorithms.
+- 🧠 Practicing problem-solving and DSA on LeetCode.
+- 🤝 Interested in Open Source, Software Engineering Internships, and Developer Collaborations.
+- 📍 Vadodara, Gujarat, India.
+- 📫 **Email:** rajputprincesingh536@gmail.com
 
 ---
+
 ## 🌐 Connect With Me
-<p align="center">
-  <a href="https://www.linkedin.com/in/prince-singh536">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://leetcode.com/princesingh536">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black"/>
-  </a>
-  <a href="https://www.hackerrank.com/princesingh536">
-    <img src="https://img.shields.io/badge/HackerRank-2EC866?logo=hackerrank&logoColor=white"/>
-  </a>
-  <a href="mailto:rajputprincesingh536@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://x.com/princesinghoff7">
-    <img src="https://img.shields.io/badge/X-black?logo=x&logoColor=white"/>
-  </a>
-  <a href="https://instagram.com/princesinghofficial7">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://facebook.com/princesinghofficial7">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white"/>
-  </a>
+
+<p align="left">
+<a href="https://www.linkedin.com/in/prince-singh536"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://leetcode.com/princesingh536"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="https://www.hackerrank.com/princesingh536"><img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
+<a href="https://x.com/princesinghoff7"><img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x&logoColor=white" /></a>
+<a href="mailto:rajputprincesingh536@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-
-
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-<p> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/> </p>
-🔧 Tools (Frontend • Backend • Database)
-<p> <!-- Frontend --> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" title="HTML"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" title="CSS"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" title="React"/> <!-- Backend --> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" title="Node.js"/> <!-- Database --> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" title="MongoDB"/> 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="40" title="Vue.js"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" width="40" title="Angular"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" title="TypeScript"/>
-  <!-- Backend Frameworks -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40" title="Flask"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="40" title="Django"/>
-
-  <!-- Data Science -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" title="NumPy"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" title="Pandas"/>
-
-  <!-- API -->
-  <img src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png" width="40" title="REST API"/>
-</p> 
-
-
-
-
----
-
-
-
-## 📊 GitHub Stats
-<br>
-<div align=center>
-  <img width=325 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=princesinghi7&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=325 src="https://github-readme-stats-salesp07.vercel.app/api?username=princesinghi7&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <img width=325 align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=princesinghi7&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-</div>
----
-
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=princesinghi7&label=Profile%20Views&color=0e75b6&style=flat"/>
+### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=javascript,typescript,java,python,cpp" />
 </p>
 
+### Frontend Development
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,angular,vue,vite" />
+</p>
 
+### Backend Development
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask,fastapi" />
+</p>
 
-⭐ *If you like my work, feel free to explore my repositories and connect with me!*  
+### Databases
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### Developer Tools & Technologies
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,firebase" />
+</p>
+
+### Core Computer Science
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- RESTful API Design
+- Authentication & Authorization (JWT)
+- Database Design
+
+---
+
+## 🚀 Featured Projects
+
+### 1. VibeConnect
+**Creator–Brand Collaboration Platform**
+
+A full-stack platform connecting content creators with brands through campaign discovery, creator profiles, analytics, and collaboration management.
+
+**Tech:** React, TypeScript, Node.js, Express.js, MongoDB, JWT.
+
+### 2. PulseCare HMS
+**Hospital Management System**
+
+A healthcare management platform designed to streamline patient management, doctor workflows, appointments, and medical records.
+
+**Tech:** React, Node.js, Express.js, MongoDB, JWT, RBAC.
+
+### 3. SafeAura
+**Women Safety Application**
+
+A safety-focused mobile application featuring emergency SOS alerts, trusted contacts, and live location sharing.
+
+**Tech:** Flutter, Dart, Firebase, GPS.
+
+### 4. Growvia
+**Freelancer & Marketing Marketplace**
+
+A marketplace concept connecting service providers and customers for digital services, creative work, and marketing solutions.
+
+**Tech:** MERN Stack.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=princesinghi7&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=princesinghi7&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=princesinghi7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+---
+
+## 📈 Contribution Activity
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=princesinghi7&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="left">
+<img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="65" alt="Pull Shark" />
+</p>
+
+**Earned:** Pull Shark 🦈
+
+Working towards more open-source contributions and GitHub achievements.
+
+---
+
+## 🎯 Current Goals
+
+- Build production-ready MERN stack applications.
+- Improve backend architecture and system design skills.
+- Contribute to meaningful open-source projects.
+- Strengthen DSA and problem-solving abilities.
+- Collaborate with developers and engineering teams.
+
+---
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=princesinghi7&label=Profile%20Views&color=blueviolet&style=flat-square" />
+</p>
+
+<p align="center">
+<b>Building. Learning. Solving. Improving. 🚀</b>
+<br/>
+<i>Turning ideas into scalable software, one commit at a time.</i>
+</p>
