@@ -1,137 +1,87 @@
-# Prince Singh
+# 👋 Prince Singh 
+### Full-Stack Web Developer | MERN Stack | Problem Solver  
 
-### Software Developer | Full-Stack Engineer | MERN Stack
+I’m a **Full-Stack Web Developer** passionate about building **scalable, efficient, and user-focused web applications**.  
+I enjoy working on backend systems, APIs, and solving real-world problems through clean code and modern technologies.
 
-I am a Computer Science undergraduate at Parul University, focused on building scalable web applications and reliable backend systems. I enjoy designing RESTful APIs, developing full-stack products, working with databases, and solving practical engineering problems.
+- 💻 Strong focus on **Backend Development**
+- 🌱 Currently improving **system design & advanced Node.js**
+- 🧠 Active **DSA problem solver**
+- 🤝 Open to **internships, freelance work, and full-time roles**
+- 📫 Reach me at: **rajputprincesingh536@gmail.com**
 
-My primary interests include backend development, software architecture, authentication systems, and building technology that solves real-world problems.
+---
+## 🌐 Connect With Me
+<p align="center">
+  <a href="https://www.linkedin.com/in/prince-singh536">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/princesingh536">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="https://www.hackerrank.com/princesingh536">
+    <img src="https://img.shields.io/badge/HackerRank-2EC866?logo=hackerrank&logoColor=white"/>
+  </a>
+  <a href="mailto:rajputprincesingh536@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://x.com/princesinghoff7">
+    <img src="https://img.shields.io/badge/X-black?logo=x&logoColor=white"/>
+  </a>
+  <a href="https://instagram.com/princesinghofficial7">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://facebook.com/princesinghofficial7">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white"/>
+  </a>
+</p>
 
-**Currently focused on:** Advanced Node.js, Backend Engineering, System Design, and Data Structures & Algorithms.
+
 
 ---
 
-## Professional Overview
+## 🛠️ Tech Stack
 
-- **Primary Focus:** Full-Stack & Backend Development
-- **Frontend:** React.js, JavaScript, TypeScript, HTML, CSS
-- **Backend:** Node.js, Express.js, REST APIs
-- **Databases:** MongoDB, MySQL
-- **Programming:** Java, JavaScript, Python
-- **Tools:** Git, GitHub, Postman, VS Code
-- **Currently Learning:** System Design & Advanced Backend Engineering
-- **Location:** Vadodara, Gujarat, India
-- **Availability:** Open to Software Engineering Internships and Opportunities
+<p> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/> </p>
+🔧 Tools (Frontend • Backend • Database)
+<p> <!-- Frontend --> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="40" title="HTML"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="40" title="CSS"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" title="React"/> <!-- Backend --> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" title="Node.js"/> <!-- Database --> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" title="MongoDB"/> 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg" width="40" title="Vue.js"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" width="40" title="Angular"/>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" title="TypeScript"/>
+  <!-- Backend Frameworks -->
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="40" title="Flask"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="40" title="Django"/>
 
----
+  <!-- Data Science -->
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" title="NumPy"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" title="Pandas"/>
 
-## Technical Expertise
+  <!-- API -->
+  <img src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png" width="40" title="REST API"/>
+</p> 
 
-| Category          | Technologies                                         |
-| ----------------- | ---------------------------------------------------- |
-| Languages         | Java, JavaScript, TypeScript, Python                 |
-| Frontend          | React.js, HTML5, CSS3, Angular                       |
-| Backend           | Node.js, Express.js, Django, Flask, FastAPI          |
-| Databases         | MongoDB, MySQL                                       |
-| Authentication    | JWT, Role-Based Access Control                       |
-| API Development   | RESTful APIs, Postman                                |
-| Tools & Platforms | Git, GitHub, VS Code, Firebase                       |
-| Core CS           | DSA, OOP, DBMS, Operating Systems, Computer Networks |
+
+
 
 ---
 
-## Selected Projects
 
-### VibeConnect
 
-**Creator–Brand Collaboration Platform**
-
-A full-stack platform designed to connect content creators with brands and simplify collaboration management.
-
-- Creator and brand dashboards
-- Campaign discovery and management
-- Profile and media kit management
-- Analytics and AI-powered assistance
-- Authentication and user management
-
-**Technology:** React, TypeScript, Node.js, Express.js, MongoDB, JWT
-
-[View Repository](https://github.com/princesinghi7/VibeConnect)
-
-### PulseCare HMS
-
-**Hospital Management System**
-
-A healthcare management platform focused on streamlining hospital workflows and managing patient-related operations.
-
-- Patient and doctor management
-- Appointment management
-- Role-based access control
-- Secure authentication
-- REST API architecture
-
-**Technology:** React, Node.js, Express.js, MongoDB, JWT
-
-### SafeAura
-
-**Women Safety Application**
-
-A mobile safety solution designed to provide emergency assistance through SOS alerts and location sharing.
-
-- Emergency SOS activation
-- Trusted contact management
-- Live location sharing
-- Firebase-based data management
-
-**Technology:** Flutter, Dart, Firebase, GPS
-
-**Recognition:** 3rd Rank – Poster Presentation, ICSUMMIT 2026, Parul University.
-
-### Growvia
-
-**Freelancer & Marketing Marketplace**
-
-A marketplace concept designed to connect service providers with customers looking for digital services and creative solutions.
-
-**Technology:** MERN Stack
-
+## 📊 GitHub Stats
+<br>
+<div align=center>
+  <img width=325 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=princesinghi7&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
+  <img width=325 src="https://github-readme-stats-salesp07.vercel.app/api?username=princesinghi7&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
+  <img width=325 align="center" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=princesinghi7&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
+</div>
 ---
 
-## Problem Solving
 
-I actively practice Data Structures and Algorithms to strengthen my problem-solving and programming fundamentals.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=princesinghi7&label=Profile%20Views&color=0e75b6&style=flat"/>
+</p>
 
-- LeetCode: [View Profile](https://leetcode.com/princesingh536)
-- HackerRank: [View Profile](https://www.hackerrank.com/princesingh536)
 
----
 
-## GitHub Activity
+⭐ *If you like my work, feel free to explore my repositories and connect with me!*  
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=princesinghi7&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=princesinghi7\&show_icons=true\&theme=github_dark\&hide_border=true)" width="49%" />   \<img src="[https://streak-stats.demolab.com?user=princesinghi7&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=princesinghi7\&theme=github-dark-blue\&hide_border=true)" width="49%" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=princesinghi7&theme=github-compact&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=princesinghi7\&theme=github-compact\&hide_border=true)" width="100%" /> \</p>
-
----
-
-## Achievements & Recognition
-
-- Pull Shark – GitHub Achievement.
-- 3rd Rank Poster Presentation – ICSUMMIT 2026, Parul University.
-- HackerRank Java Certification.
-- Active participant in coding practice and open-source learning.
-
----
-
-## Connect
-
-- **LinkedIn:** [Prince Singh](https://www.linkedin.com/in/prince-singh536)
-- **GitHub:** [princesinghi7](https://github.com/princesinghi7)
-- **LeetCode:** [Prince Singh](https://leetcode.com/princesingh536)
-- **HackerRank:** [Prince Singh](https://www.hackerrank.com/princesingh536)
-- **Email:** [rajputprincesingh536@gmail.com](mailto\:rajputprincesingh536@gmail.com)
-
----
-
-\<p align="center">
-&#x20; \<i>Building practical solutions through engineering, continuous learning, and problem-solving.\</i>
-\</p>
